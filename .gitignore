@@ -1,0 +1,4 @@
+node_modules/
+.openai/
+*.zip
+dist/__qa-*
