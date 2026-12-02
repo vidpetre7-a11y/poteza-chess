@@ -1,5 +1,7 @@
 # ♟️ Poteza — vsak dan boljša igra
 
+**[Odpri aplikacijo Poteza →](https://vidpetre7-a11y.github.io/poteza-chess/)**
+
 Interaktivna aplikacija v slovenščini za učenje **francoske** in **Caro-Kann obrambe**. Kratke lekcije, igra na šahovnici, kvizi in ponavljanje v duhu vsakodnevnega učenja.
 
 ## Kaj je vključeno
@@ -31,7 +33,7 @@ Odpri `http://localhost:8080`. Datoteke ne odpiraj neposredno z `file://`, ker a
 
 ## GitHub Pages
 
-Mapa `docs/` je kopija preverjene izdaje iz `dist/` in je pripravljena za GitHub Pages. V **Settings → Pages** izberi **Deploy from a branch**, vejo **main** in mapo **/docs**. Po spremembah izvedi `npm run build`, `npm test` in `npm run release`, nato shrani spremembe obeh map.
+Aplikacija je objavljena na **[https://vidpetre7-a11y.github.io/poteza-chess/](https://vidpetre7-a11y.github.io/poteza-chess/)**. GitHub Pages je nastavljen na **Deploy from a branch**, vejo **main** in mapo **/docs**. Mapa `docs/` je kopija preverjene izdaje iz `dist/`. Po spremembah izvedi `npm run build`, `npm test` in `npm run release`, nato shrani spremembe obeh map.
 
 Aplikacija uporablja relativne poti, zato deluje tudi pod potjo repozitorija. Ob spremembah predpomnjenih datotek zvišaj različico predpomnilnika v `dist/sw.js`.
 
